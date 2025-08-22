@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Mensagem Aleat�ria</title>
+<style>
+  body { font-family: Arial; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+  button { padding: 10px 20px; font-size: 16px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1 id="message">Clique no bot�o para uma mensagem!</h1>
+<button onclick="showMessage()">Nova Mensagem</button>
+
+<script>
+const messages = [
+  "Voc� consegue!",
+  "Hoje � um bom dia!",
+  "Continue aprendendo!",
+  "Frontend � divertido!",
+  "Mais um clique, mais uma mensagem!"
+];
+
+function showMessage() {
+  const msg = messages[Math.floor(Math.random()*messages.length)];
+  document.getElementById('message').textContent = msg;
+}
+</script>
+</body>
+</html>
+
+
+# Random Message
+
+Simple project that shows a random message when clicking a button.  
+
+**How it works:**
+- Click the button to display a random motivational or fun message.
+
+**Technologies:** HTML, CSS, JavaScript
